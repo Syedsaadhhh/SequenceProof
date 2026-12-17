@@ -10,3 +10,12 @@ venv/
 .vscode/
 sequenceproof-evidence.json
 
+
+# Local secrets (added for security hardening)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
